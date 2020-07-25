@@ -18,7 +18,7 @@ constructing some common types of effects.
 
 ## Inheritance
 
-[`CustomDebugOutputConvertible`](/CustomDebugOutputConvertible), `Publisher`
+[`CustomDebugOutputConvertible`](./CustomDebugOutputConvertible), `Publisher`
 
 ## Initializers
 
